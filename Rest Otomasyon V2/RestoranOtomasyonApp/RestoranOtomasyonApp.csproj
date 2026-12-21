@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B7E1C2D3-4F5A-4B6C-8D9E-0A1B2C3D4E5F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>RestoranOtomasyonApp</RootNamespace>
+    <AssemblyName>RestoranOtomasyonApp</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <LangVersion>7.3</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Data\Db.cs" />
+    <Compile Include="Data\LookupLoader.cs" />
+    <Compile Include="Data\Session.cs" />
+    <Compile Include="Data\PosRepository.cs" />
+    <Compile Include="Models\CrudConfig.cs" />
+    <Compile Include="Models\TableConfigs.cs" />
+    <Compile Include="Models\PosModels.cs" />
+    <Compile Include="UI\Theme.cs" />
+    <Compile Include="UI\ScreenAttribute.cs" />
+    <Compile Include="UI\MainForm.cs" />
+    <Compile Include="UI\YonetimForm.cs" />
+    <Compile Include="Forms\CrudForm.cs" />
+    <Compile Include="Forms\MasaSiparisForm.cs" />
+    <Compile Include="Forms\PatronGirisForm.cs" />
+    <Compile Include="Forms\AyinCalisaniForm.cs" />
+    <Compile Include="Forms\LogForm.cs" />
+    <Compile Include="Forms\KategorilerForm.cs" />
+    <Compile Include="Forms\MenulerForm.cs" />
+    <Compile Include="Forms\MusterilerForm.cs" />
+    <Compile Include="Forms\TedarikcilerForm.cs" />
+    <Compile Include="Forms\MasalarForm.cs" />
+    <Compile Include="Forms\AdisyonlarForm.cs" />
+    <Compile Include="Forms\SiparislerForm.cs" />
+    <Compile Include="Forms\TedarikciMenulerForm.cs" />
+    <Compile Include="Forms\IslemLoglariForm.cs" />
+    <Compile Include="Forms\GarsonlarForm.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

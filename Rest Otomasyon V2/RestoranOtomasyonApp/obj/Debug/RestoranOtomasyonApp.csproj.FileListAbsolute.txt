@@ -1,0 +1,7 @@
+C:\Users\1\OneDrive\Masaüstü\Rest otomasyon\RestoranOtomasyonApp\obj\Debug\RestoranOtomasyonApp.csproj.AssemblyReference.cache
+C:\Users\1\OneDrive\Masaüstü\Rest otomasyon\RestoranOtomasyonApp\obj\Debug\RestoranOtomasyonApp.csproj.CoreCompileInputs.cache
+C:\Users\1\OneDrive\Masaüstü\Rest otomasyon\RestoranOtomasyonApp\bin\Debug\RestoranOtomasyonApp.exe.config
+C:\Users\1\OneDrive\Masaüstü\Rest otomasyon\RestoranOtomasyonApp\bin\Debug\RestoranOtomasyonApp.exe
+C:\Users\1\OneDrive\Masaüstü\Rest otomasyon\RestoranOtomasyonApp\bin\Debug\RestoranOtomasyonApp.pdb
+C:\Users\1\OneDrive\Masaüstü\Rest otomasyon\RestoranOtomasyonApp\obj\Debug\RestoranOtomasyonApp.exe
+C:\Users\1\OneDrive\Masaüstü\Rest otomasyon\RestoranOtomasyonApp\obj\Debug\RestoranOtomasyonApp.pdb
